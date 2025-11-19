@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tamil Nadu Foodies</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #fdf4ea;
+    }
+
+    /* Header */
+    .header {
+        background: #ff6a21;
+        color: white;
+        text-align: center;
+        padding: 18px;
+        font-size: 26px;
+        font-weight: bold;
+    }
+
+    /* Main Layout */
+    .container {
+        display: flex;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    /* Sidebar */
+    .sidebar {
+        width: 22%;
+        background: white;
+        border-radius: 10px;
+        padding: 20px;
+        box-shadow: 0 0 10px #ddd;
+    }
+
+    .sidebar h2 {
+        color: #d35400;
+        margin-top: 0;
+    }
+
+    .rest-item {
+        display: flex;
+        align-items: center;
+        padding: 12px;
+        border-radius: 10px;
+        margin-bottom: 10px;
+        cursor: pointer;
+    }
+
+    .rest-item.active {
+        border: 2px solid #ff6a21;
+        background: #fff3e6;
+    }
+
+    .rest-item img {
+        width: 50px;
+        border-radius: 5px;
+        margin-right: 12px;
+    }
+
+    /* Menu Section */
+    .menu {
+        width: 40%;
+        background: white;
+        border-radius: 10px;
+        padding: 20px;
+        box-shadow: 0 0 10px #ddd;
+    }
+
+    .menu h2 {
+        color: #d35400;
+    }
+
+    .food-card {
+        background: #fff6ed;
+        border-radius: 10px;
+        padding: 15px;
+        margin-bottom: 20px;
+        text-align: center;
+        box-shadow: 0 0 10px #eee;
+    }
+
+    .food-card img {
+        width: 120px;
+    }
+
+    .food-card button {
+        background: #ff6a21;
+        padding: 10px 15px;
+        border: none;
+        color: white;
+        border-radius: 8px;
+        cursor: pointer;
+        margin-top: 10px;
+        font-size: 15px;
+    }
+
+    /* Cart Section */
+    .cart {
+        width: 30%;
+        background: white;
+        border-radius: 10px;
+        padding: 20px;
+        box-shadow: 0 0 10px #ddd;
+    }
+
+    .cart h2 {
+        color: #d35400;
+    }
+
+    .cart-item {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 12px 0;
+        border-bottom: 1px solid #eee;
+    }
+
+    .qty-btn {
+        background: #ff6a21;
+        color: white;
+        border: none;
+        border-radius: 50%;
+        width: 26px;
+        height: 26px;
+        cursor: pointer;
+        font-size: 16px;
+    }
+
+    .remove {
+        color: red;
+        cursor: pointer;
+        font-size: 20px;
+    }
+
+    .total {
+        text-align: right;
+        font-size: 22px;
+        font-weight: bold;
+        margin-top: 25px;
+        border-top: 2px solid #ffbc8b;
+        padding-top: 15px;
+        color: #d35400;
+    }
+
+    .order-btn {
+        background: #2ecc71;
+        padding: 15px;
+        width: 100%;
+        border: none;
+        font-size: 18px;
+        border-radius: 10px;
+        color: white;
+        cursor: pointer;
+        margin-top: 15px;
+    }
+</style>
+</head>
+<body>
+
+<div class="header">Tamil Nadu Foodies - Fresh & Delicious Food Delivery</div>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h2>Restaurants</h2>
+
+        <div class="rest-item">
+            <img src="https://via.placeholder.com/50">
+            Chennai Delights
+        </div>
+
+        <div class="rest-item active">
+            <img src="https://via.placeholder.com/50">
+            Madurai Feast
+        </div>
+
+        <div class="rest-item">
+            <img src="https://via.placeholder.com/50">
+            Coimbatore Treats
+        </div>
+    </div>
+
+    <!-- Menu -->
+    <div class="menu">
+        <h2>Madurai Feast Menu</h2>
+
+        <div class="food-card">
+            <img src="https://via.placeholder.com/120">
+            <h3>Kothu Parotta</h3>
+            <p>₹120.00</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="food-card">
+            <img src="https://via.placeholder.com/120">
+            <h3>Jigarthanda</h3>
+            <p>₹60.00</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="food-card">
+            <img src="https://via.placeholder.com/120">
+            <h3>Paruthi Paal</h3>
+            <p>₹50.00</p>
+            <button>Add to Cart</button>
+        </div>
+    </div>
+
+    <!-- Cart -->
+    <div class="cart">
+        <h2>Your Cart</h2>
+
+        <div class="cart-item">
+            Kothu Parotta  
+            <div>
+                <button class="qty-btn">-</button> 2 
+                <button class="qty-btn">+</button>
+                <span class="remove">×</span>
+            </div>
+        </div>
+
+        <div class="cart-item">
+            Jigarthanda
+            <div>
+                <button class="qty-btn">-</button> 1 
+                <button class="qty-btn">+</button>
+                <span class="remove">×</span>
+            </div>
+        </div>
+
+        <div class="cart-item">
+            Paruthi Paal
+            <div>
+                <button class="qty-btn">-</button> 1 
+                <button class="qty-btn">+</button>
+                <span class="remove">×</span>
+            </div>
+        </div>
+
+        <div class="total">Total: ₹350.00</div>
+
+        <button class="order-btn">Place Order</button>
+    </div>
+
+</div>
+
+</body>
+</html>
